@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us · THREAD</title>
+<meta name="description" content="THREAD – Customer Care, Sizing Inquiries, Order Help and Store Contact">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1A1A'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2.3">
+</head>
+<body data-page="contact" data-require="" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="promo-bar">Free shipping over EGP 1,500 · Use code <b>WELCOME10</b> for 10% off your first order</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-row">
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" class="">Home</a>
+      <a href="shop.html" class="">Shop</a> <a href="wishlist.html" class="">Wishlist</a>
+      <button class="icon-btn side-menu-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-auth-mobile" data-auth-links></div>
+    </nav>
+
+    <form class="header-search" action="shop.html" method="get" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Search products" aria-label="Search products">
+    </form>
+
+    <div class="nav-actions">
+      <div class="auth-links" data-auth-links></div>
+      <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount" hidden>0</span>
+      </a>
+      <button class="icon-btn side-menu-btn mobile-side-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="container page-head">
+  <div class="crumbs"><a href="index.html">Home</a> / Contact Us</div>
+  <span class="eyebrow">Customer Care &amp; Support</span>
+  <h1>We’re here to help.</h1>
+  <p class="muted" style="max-width:58ch">Questions about your order, sizing recommendations, or return requests? Get in touch with our team in Cairo.</p>
+</div>
+
+<div class="container" style="padding-bottom:72px">
+  <div class="two-col" style="padding-bottom:0">
+
+    <div>
+      <div class="card" style="margin-bottom:24px">
+        <h2 style="font-size:1.25rem;margin:0 0 20px">Send us a message</h2>
+        <div id="contactNotice"></div>
+        <form id="contactForm" novalidate>
+          <div class="grid-2">
+            <div class="field" id="fName">
+              <label for="cName">Your name *</label>
+              <input type="text" id="cName" placeholder="e.g. Maya Amin" required>
+              <div class="err">Please enter your name.</div>
+            </div>
+            <div class="field" id="fEmail">
+              <label for="cEmail">Email address *</label>
+              <input type="email" id="cEmail" placeholder="you@example.com" autocomplete="email" required>
+              <div class="err">Please enter a valid email address.</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="cTopic">Inquiry topic</label>
+              <select id="cTopic">
+                <option value="Order & Delivery">Order tracking &amp; delivery</option>
+                <option value="Sizing Help">Smart Size Finder &amp; fit advice</option>
+                <option value="Returns & Exchanges">Return or exchange request</option>
+                <option value="Styling & Catalog">Complete the Look styling inquiry</option>
+                <option value="General">General feedback</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cOrder">Order number (optional)</label>
+              <input type="text" id="cOrder" placeholder="e.g. 1001" inputmode="numeric">
+            </div>
+          </div>
+
+          <div class="field" id="fMsg">
+            <label for="cMsg">Message *</label>
+            <textarea id="cMsg" placeholder="How can we help you today?" required></textarea>
+            <div class="err">Please enter a message (at least 10 characters).</div>
+          </div>
+
+          <button class="btn primary" type="submit" id="cSubmit" style="margin-top:8px">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send message
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom:20px">
+        <h3 style="font-size:1.15rem;margin-bottom:16px">Direct contacts</h3>
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div style="width:38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--accent-d);display:grid;place-items:center;flex-shrink:0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <b style="display:block;font-size:.92rem;color:var(--ink)">Email Support</b>
+              <a href="mailto:support@thread.store" style="color:var(--accent-d);font-size:.9rem">support@thread.store</a>
+              <span class="muted" style="display:block;font-size:.8rem;margin-top:2px">Response within 24 hours</span>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div style="width:38px;height:38px;border-radius:10px;background:var(--sage-soft);color:#2e4a2c;display:grid;place-items:center;flex-shrink:0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <b style="display:block;font-size:.92rem;color:var(--ink)">Phone &amp; WhatsApp</b>
+              <span style="font-size:.9rem;color:var(--ink-2)">+20 2 2738 0000 / 010 1234 5678</span>
+              <span class="muted" style="display:block;font-size:.8rem;margin-top:2px">Sun–Thu, 9:00 AM – 7:00 PM</span>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <div style="width:38px;height:38px;border-radius:10px;background:var(--surface-2);color:var(--ink);display:grid;place-items:center;flex-shrink:0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <b style="display:block;font-size:.92rem;color:var(--ink)">Cairo Studio</b>
+              <span style="font-size:.9rem;color:var(--ink-2)">14 Brazil Street, Zamalek, Cairo, Egypt</span>
+              <span class="muted" style="display:block;font-size:.8rem;margin-top:2px">Visits by appointment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="background:var(--surface-2);border-style:dashed">
+        <h3 style="font-size:1.05rem;margin-bottom:8px">Looking for order updates?</h3>
+        <p class="muted" style="font-size:.88rem;line-height:1.6;margin-bottom:14px">You can track your package progress directly with your order number without contacting support.</p>
+        <a href="track-order.html" class="btn small">Track my order &rarr;</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+      <p class="muted">Everyday clothing, sized right and styled together.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="shop.html">All products</a>
+      <a href="shop.html?cat=Tops">Tops</a>
+      <a href="shop.html?cat=Bottoms">Bottoms</a>
+      <a href="shop.html?cat=Outerwear">Outerwear</a>
+    </div>
+    <div>
+      <h4>Account</h4>
+      <a href="account.html">My account</a>
+      <a href="orders.html">My orders</a>
+      <a href="track-order.html">Track your order</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <div>
+      <h4>Information</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="regulations.html">Shopping Regulations</a>
+      <a href="admin/index.html">Admin dashboard</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 THREAD · Clothing Management System</span>
+    <span class="muted">Demo data is stored in your browser only.</span>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/seed.js?v=2.3"></script>
+<script src="assets/js/core.js?v=2.3"></script>
+<script>
+(function() {
+  'use strict';
+  const { qs, toast } = CMS;
+  const form = qs('#contactForm');
+  if (!form) return;
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    let valid = true;
+
+    const name = qs('#cName');
+    const fName = qs('#fName');
+    if (!name.value.trim()) {
+      fName.classList.add('invalid');
+      valid = false;
+    } else {
+      fName.classList.remove('invalid');
+    }
+
+    const email = qs('#cEmail');
+    const fEmail = qs('#fEmail');
+    if (!email.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+      fEmail.classList.add('invalid');
+      valid = false;
+    } else {
+      fEmail.classList.remove('invalid');
+    }
+
+    const msg = qs('#cMsg');
+    const fMsg = qs('#fMsg');
+    if (!msg.value.trim() || msg.value.trim().length < 10) {
+      fMsg.classList.add('invalid');
+      valid = false;
+    } else {
+      fMsg.classList.remove('invalid');
+    }
+
+    if (!valid) return;
+
+    toast('Thank you! Your message has been sent. We will respond within 24 hours.', 'success');
+    qs('#contactNotice').innerHTML = `
+      <div class="alert success" style="margin-bottom:20px">
+        <div>
+          <b>Message sent successfully!</b><br>
+          Thank you <b>${CMS.esc(name.value.trim())}</b>, our customer support team has received your inquiry and will follow up at <b>${CMS.esc(email.value.trim())}</b> shortly.
+        </div>
+      </div>`;
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>

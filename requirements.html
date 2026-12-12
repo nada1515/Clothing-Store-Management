@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRS Coverage · THREAD</title>
+<meta name="description" content="THREAD – Clothing Management System">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1A1A'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2.3">
+</head>
+<body data-page="requirements" data-require="" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="promo-bar" data-req="UFR-02">Free shipping over EGP 1,500 · Use code <b>WELCOME10</b> for 10% off your first order</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-row">
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="index.html" data-req="UFR-01"><span class="logo-mark">T</span>THREAD</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation" data-req="NFR-13">
+      <a href="index.html" class="" >Home</a>      <a href="shop.html" class="" >Shop</a> <a href="wishlist.html" class="" >Wishlist</a>
+      <button class="icon-btn side-menu-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+ <div class="nav-auth-mobile" data-auth-links></div>
+    </nav>
+
+    <form class="header-search" action="shop.html" method="get" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Search products" aria-label="Search products">
+    </form>
+
+    <div class="nav-actions">
+      <div class="auth-links" data-auth-links></div>
+      <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount" hidden>0</span>
+      </a>
+      <button class="icon-btn side-menu-btn mobile-side-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="container req-hero">
+  <span class="eyebrow">Traceability</span>
+  <h1>SRS coverage</h1>
+  <p class="lead muted" style="max-width:64ch">Every requirement from the Software Requirements Specification, with the page where you can see it working. Turn on <b>“Show requirement tags”</b> in the footer to see these IDs on the live pages.</p>
+
+  <div class="cov-grid">
+        <div class="cov"><b>58</b><span>User functional requirements</span>
+      <div class="meter" title="58 front end · 0 simulated · 0 server">
+        <i class="m-ui" style="width:100%"></i><i class="m-demo" style="width:0%"></i><i class="m-backend" style="width:0%"></i></div></div>
+        <div class="cov"><b>56</b><span>System functional requirements</span>
+      <div class="meter" title="16 front end · 40 simulated · 0 server">
+        <i class="m-ui" style="width:28.571428571429%"></i><i class="m-demo" style="width:71.428571428571%"></i><i class="m-backend" style="width:0%"></i></div></div>
+        <div class="cov"><b>41</b><span>Non-functional requirements</span>
+      <div class="meter" title="11 front end · 26 simulated · 4 server">
+        <i class="m-ui" style="width:26.829268292683%"></i><i class="m-demo" style="width:63.414634146341%"></i><i class="m-backend" style="width:9.7560975609756%"></i></div></div>
+      </div>
+  <div class="legend">
+    <span><i class="m-ui"></i><b>In the front end</b> – visible and working in the UI</span>
+    <span><i class="m-demo"></i><b>Simulated in browser</b> – works in the demo with browser storage; replace with PHP + database</span>
+    <span><i class="m-backend"></i><b>Needs server / hosting</b> – done on the server side (HTTPS, backups…)</span>
+  </div>
+
+  <div class="tool-row">
+    <input class="grow" type="search" id="rq" placeholder="Search requirements, e.g. wishlist, NFR-12…" aria-label="Search requirements">
+    <select id="rtype" aria-label="Type"><option value="">All types</option><option value="UFR">User functional requirements</option><option value="SFR">System functional requirements</option><option value="NFR">Non-functional requirements</option></select>
+    <select id="rstatus" aria-label="Status"><option value="">Any status</option><option value="ui">In the front end</option><option value="demo">Simulated in browser</option><option value="backend">Needs server / hosting</option></select>
+  </div>
+
+  <div id="reqList" style="padding-bottom:64px">
+        <div class="req-group" data-group="UFR|Home Page" data-type="UFR"><h3>Home Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Home Page" data-text="ufr-01 users shall be able to view the home page, including the website logo and navigation menu. home page">
+      <code>UFR-01</code>
+      <div><p>Users shall be able to view the Home page, including the website logo and navigation menu.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Home Page" data-text="ufr-02 customers shall be able to view featured products and available promotions. home page">
+      <code>UFR-02</code>
+      <div><p>Customers shall be able to view featured products and available promotions.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Home Page" data-text="ufr-03 users shall be able to navigate to the shop, login, register, and other available pages. home page">
+      <code>UFR-03</code>
+      <div><p>Users shall be able to navigate to the Shop, Login, Register, and other available pages.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Shop Page" data-type="UFR"><h3>Shop Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shop Page" data-text="ufr-04 customers shall be able to browse available clothing products. shop page">
+      <code>UFR-04</code>
+      <div><p>Customers shall be able to browse available clothing products.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shop Page" data-text="ufr-05 customers shall be able to search for products by name or keyword. shop page">
+      <code>UFR-05</code>
+      <div><p>Customers shall be able to search for products by name or keyword.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shop Page" data-text="ufr-06 customers shall be able to filter products by category, size, color, and price. shop page">
+      <code>UFR-06</code>
+      <div><p>Customers shall be able to filter products by category, size, color, and price.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shop Page" data-text="ufr-07 customers shall be able to sort products by price, newest arrivals, or other available options. shop page">
+      <code>UFR-07</code>
+      <div><p>Customers shall be able to sort products by price, newest arrivals, or other available options.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shop Page" data-text="ufr-08 customers shall be able to open a product&#039;s details page. shop page">
+      <code>UFR-08</code>
+      <div><p>Customers shall be able to open a product&#039;s details page.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Product Details Page" data-type="UFR"><h3>Product Details Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Details Page" data-text="ufr-09 customers shall be able to view a product&#039;s description, images, price, sizes, colors, and availability. product details page">
+      <code>UFR-09</code>
+      <div><p>Customers shall be able to view a product&#039;s description, images, price, sizes, colors, and availability.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Details Page" data-text="ufr-10 customers shall be able to select an available size, color, and quantity. product details page">
+      <code>UFR-10</code>
+      <div><p>Customers shall be able to select an available size, color, and quantity.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Details Page" data-text="ufr-11 customers shall be able to add a product to the cart after selecting the required options. product details page">
+      <code>UFR-11</code>
+      <div><p>Customers shall be able to add a product to the cart after selecting the required options.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Details Page" data-text="ufr-12 customers shall be able to use the smart size finder to get a suitable size recommendation. product details page">
+      <code>UFR-12</code>
+      <div><p>Customers shall be able to use the Smart Size Finder to get a suitable size recommendation.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Details Page" data-text="ufr-13 customers shall be able to view matching products through the complete the look feature. product details page">
+      <code>UFR-13</code>
+      <div><p>Customers shall be able to view matching products through the Complete the Look feature.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Details Page" data-text="ufr-14 customers shall be able to open the details of recommended products. product details page">
+      <code>UFR-14</code>
+      <div><p>Customers shall be able to open the details of recommended products.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Login Page" data-type="UFR"><h3>Login Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Login Page" data-text="ufr-15 registered customers shall be able to enter their email address and password to log in. login page">
+      <code>UFR-15</code>
+      <div><p>Registered customers shall be able to enter their email address and password to log in.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Login Page" data-text="ufr-16 customers shall be able to receive feedback when their login information is incorrect. login page">
+      <code>UFR-16</code>
+      <div><p>Customers shall be able to receive feedback when their login information is incorrect.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Register Page" data-type="UFR"><h3>Register Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Register Page" data-text="ufr-17 new customers shall be able to enter the information required to create an account. register page">
+      <code>UFR-17</code>
+      <div><p>New customers shall be able to enter the information required to create an account.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="register.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Register Page" data-text="ufr-18 customers shall be able to submit their registration details to create an account. register page">
+      <code>UFR-18</code>
+      <div><p>Customers shall be able to submit their registration details to create an account.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="register.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|My Account Page" data-type="UFR"><h3>My Account Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|My Account Page" data-text="ufr-19 customers shall be able to view and update their personal information. my account page">
+      <code>UFR-19</code>
+      <div><p>Customers shall be able to view and update their personal information.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="account.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|My Account Page" data-text="ufr-20 customers shall be able to manage saved shipping addresses. my account page">
+      <code>UFR-20</code>
+      <div><p>Customers shall be able to manage saved shipping addresses.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="account.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|My Account Page" data-text="ufr-21 customers shall be able to change their password through the available verification process. my account page">
+      <code>UFR-21</code>
+      <div><p>Customers shall be able to change their password through the available verification process.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="account.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Shopping Cart" data-type="UFR"><h3>Shopping Cart</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shopping Cart" data-text="ufr-22 customers shall be able to view products in their cart, including selected options, quantities, and prices. shopping cart">
+      <code>UFR-22</code>
+      <div><p>Customers shall be able to view products in their cart, including selected options, quantities, and prices.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shopping Cart" data-text="ufr-23 customers shall be able to change product quantities or remove items. shopping cart">
+      <code>UFR-23</code>
+      <div><p>Customers shall be able to change product quantities or remove items.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Shopping Cart" data-text="ufr-24 customers shall be able to review the cart total before proceeding to checkout. shopping cart">
+      <code>UFR-24</code>
+      <div><p>Customers shall be able to review the cart total before proceeding to checkout.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Checkout Page" data-type="UFR"><h3>Checkout Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Checkout Page" data-text="ufr-25 customers shall be able to enter or select a shipping address. checkout page">
+      <code>UFR-25</code>
+      <div><p>Customers shall be able to enter or select a shipping address.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Checkout Page" data-text="ufr-26 customers shall be able to choose from the payment methods supported by the website. checkout page">
+      <code>UFR-26</code>
+      <div><p>Customers shall be able to choose from the payment methods supported by the website.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Checkout Page" data-text="ufr-27 customers shall be able to review their order summary before confirming the purchase. checkout page">
+      <code>UFR-27</code>
+      <div><p>Customers shall be able to review their order summary before confirming the purchase.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Order Confirmation Page" data-type="UFR"><h3>Order Confirmation Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Confirmation Page" data-text="ufr-28 customers shall be able to view a confirmation after a successful purchase. order confirmation page">
+      <code>UFR-28</code>
+      <div><p>Customers shall be able to view a confirmation after a successful purchase.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order-confirmation.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Confirmation Page" data-text="ufr-29 customers shall be able to view the order number, ordered products, quantities, and total amount. order confirmation page">
+      <code>UFR-29</code>
+      <div><p>Customers shall be able to view the order number, ordered products, quantities, and total amount.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order-confirmation.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Confirmation Page" data-text="ufr-30 customers shall be able to access their order details or order history from the confirmation page. order confirmation page">
+      <code>UFR-30</code>
+      <div><p>Customers shall be able to access their order details or order history from the confirmation page.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order-confirmation.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Wishlist" data-type="UFR"><h3>Wishlist</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Wishlist" data-text="ufr-31 logged-in customers shall be able to view their wishlist. wishlist">
+      <code>UFR-31</code>
+      <div><p>Logged-in customers shall be able to view their wishlist.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="wishlist.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Wishlist" data-text="ufr-32 customers shall be able to add products to or remove products from their wishlist. wishlist">
+      <code>UFR-32</code>
+      <div><p>Customers shall be able to add products to or remove products from their wishlist.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="wishlist.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Wishlist" data-text="ufr-33 customers shall be able to open products from the wishlist and move available items to the cart after selecting the required options. wishlist">
+      <code>UFR-33</code>
+      <div><p>Customers shall be able to open products from the wishlist and move available items to the cart after selecting the required options.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="wishlist.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|My Orders Page" data-type="UFR"><h3>My Orders Page</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|My Orders Page" data-text="ufr-34 customers shall be able to view their current and previous orders. my orders page">
+      <code>UFR-34</code>
+      <div><p>Customers shall be able to view their current and previous orders.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="orders.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|My Orders Page" data-text="ufr-35 customers shall be able to view each order&#039;s number, date, total amount, and status. my orders page">
+      <code>UFR-35</code>
+      <div><p>Customers shall be able to view each order&#039;s number, date, total amount, and status.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="orders.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|My Orders Page" data-text="ufr-36 customers shall be able to open an order to view its products and quantities. my orders page">
+      <code>UFR-36</code>
+      <div><p>Customers shall be able to open an order to view its products and quantities.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="orders.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Order Tracking and Details" data-type="UFR"><h3>Order Tracking and Details</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Tracking and Details" data-text="ufr-37 customers shall be able to view the current status of their orders. order tracking and details">
+      <code>UFR-37</code>
+      <div><p>Customers shall be able to view the current status of their orders.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Tracking and Details" data-text="ufr-38 customers shall be able to view available shipping and tracking information. order tracking and details">
+      <code>UFR-38</code>
+      <div><p>Customers shall be able to view available shipping and tracking information.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Tracking and Details" data-text="ufr-39 customers shall be able to review the products, quantities, and totals of their orders. order tracking and details">
+      <code>UFR-39</code>
+      <div><p>Customers shall be able to review the products, quantities, and totals of their orders.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Admin Dashboard" data-type="UFR"><h3>Admin Dashboard</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Admin Dashboard" data-text="ufr-40 administrators shall be able to access the admin dashboard. admin dashboard">
+      <code>UFR-40</code>
+      <div><p>Administrators shall be able to access the Admin Dashboard.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Admin Dashboard" data-text="ufr-41 administrators shall be able to view statistics about products, orders, and customers. admin dashboard">
+      <code>UFR-41</code>
+      <div><p>Administrators shall be able to view statistics about products, orders, and customers.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Admin Dashboard" data-text="ufr-42 administrators shall be able to navigate to product management, order management, and customer management. admin dashboard">
+      <code>UFR-42</code>
+      <div><p>Administrators shall be able to navigate to Product Management, Order Management, and Customer Management.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/index.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Product Management" data-type="UFR"><h3>Product Management</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Management" data-text="ufr-43 administrators shall be able to view, add, edit, and remove or deactivate products. product management">
+      <code>UFR-43</code>
+      <div><p>Administrators shall be able to view, add, edit, and remove or deactivate products.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Management" data-text="ufr-44 administrators shall be able to manage product descriptions, images, prices, categories, sizes, and colors. product management">
+      <code>UFR-44</code>
+      <div><p>Administrators shall be able to manage product descriptions, images, prices, categories, sizes, and colors.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Management" data-text="ufr-45 administrators shall be able to update stock quantities and product availability. product management">
+      <code>UFR-45</code>
+      <div><p>Administrators shall be able to update stock quantities and product availability.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Product Management" data-text="ufr-46 administrators shall be able to manage product size charts used by smart size finder. product management">
+      <code>UFR-46</code>
+      <div><p>Administrators shall be able to manage product size charts used by Smart Size Finder.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Order Management" data-type="UFR"><h3>Order Management</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Management" data-text="ufr-47 administrators shall be able to view customer orders and their details. order management">
+      <code>UFR-47</code>
+      <div><p>Administrators shall be able to view customer orders and their details.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/orders.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Order Management" data-text="ufr-48 administrators shall be able to update order statuses according to the allowed process. order management">
+      <code>UFR-48</code>
+      <div><p>Administrators shall be able to update order statuses according to the allowed process.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/orders.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Customer Management" data-type="UFR"><h3>Customer Management</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Customer Management" data-text="ufr-49 administrators shall be able to view and search registered customers. customer management">
+      <code>UFR-49</code>
+      <div><p>Administrators shall be able to view and search registered customers.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/customers.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Customer Management" data-text="ufr-50 administrators shall be able to view customer details and their order history. customer management">
+      <code>UFR-50</code>
+      <div><p>Administrators shall be able to view customer details and their order history.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/customers.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Customer Management" data-text="ufr-51 administrators shall be able to update permitted customer information or restrict accounts when authorized. customer management">
+      <code>UFR-51</code>
+      <div><p>Administrators shall be able to update permitted customer information or restrict accounts when authorized.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="admin/customers.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Smart Size Finder" data-type="UFR"><h3>Smart Size Finder</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Smart Size Finder" data-text="ufr-52 customers shall be able to enter their body measurements or required sizing information. smart size finder">
+      <code>UFR-52</code>
+      <div><p>Customers shall be able to enter their body measurements or required sizing information.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Smart Size Finder" data-text="ufr-53 customers shall be able to view the recommended size and relevant sizing information. smart size finder">
+      <code>UFR-53</code>
+      <div><p>Customers shall be able to view the recommended size and relevant sizing information.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Smart Size Finder" data-text="ufr-54 customers shall be able to select an available recommended size and add the product to their cart. smart size finder">
+      <code>UFR-54</code>
+      <div><p>Customers shall be able to select an available recommended size and add the product to their cart.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+        <div class="req-group" data-group="UFR|Complete the Look" data-type="UFR"><h3>Complete the Look</h3><span>UFR</span></div>
+        <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Complete the Look" data-text="ufr-55 customers shall be able to view matching products based on the selected clothing item. complete the look">
+      <code>UFR-55</code>
+      <div><p>Customers shall be able to view matching products based on the selected clothing item.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Complete the Look" data-text="ufr-56 customers shall be able to view the images, names, and prices of recommended products. complete the look">
+      <code>UFR-56</code>
+      <div><p>Customers shall be able to view the images, names, and prices of recommended products.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Complete the Look" data-text="ufr-57 customers shall be able to select recommended products and add them to their cart. complete the look">
+      <code>UFR-57</code>
+      <div><p>Customers shall be able to select recommended products and add them to their cart.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="UFR" data-status="ui" data-group="UFR|Complete the Look" data-text="ufr-58 customers shall be able to view the combined price of the selected outfit items. complete the look">
+      <code>UFR-58</code>
+      <div><p>Customers shall be able to view the combined price of the selected outfit items.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Home Page" data-type="SFR"><h3>Home Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Home Page" data-text="sfr-01 the system shall display the home page with the website logo, navigation menu, featured products, and available promotions. home page">
+      <code>SFR-01</code>
+      <div><p>The system shall display the Home page with the website logo, navigation menu, featured products, and available promotions.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Home Page" data-text="sfr-02 the system shall provide working links to the website&#039;s available pages. home page">
+      <code>SFR-02</code>
+      <div><p>The system shall provide working links to the website&#039;s available pages.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Shop Page" data-type="SFR"><h3>Shop Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Shop Page" data-text="sfr-03 the system shall retrieve and display available clothing products with their names, images, prices, and stock status. shop page">
+      <code>SFR-03</code>
+      <div><p>The system shall retrieve and display available clothing products with their names, images, prices, and stock status.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Shop Page" data-text="sfr-04 the system shall return products that match the customer&#039;s search, filter, and sorting options. shop page">
+      <code>SFR-04</code>
+      <div><p>The system shall return products that match the customer&#039;s search, filter, and sorting options.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Shop Page" data-text="sfr-05 the system shall open the correct product details page when a product is selected. shop page">
+      <code>SFR-05</code>
+      <div><p>The system shall open the correct product details page when a product is selected.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Product Details Page" data-type="SFR"><h3>Product Details Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Product Details Page" data-text="sfr-06 the system shall display the selected product&#039;s description, images, price, sizes, colors, and availability. product details page">
+      <code>SFR-06</code>
+      <div><p>The system shall display the selected product&#039;s description, images, price, sizes, colors, and availability.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Product Details Page" data-text="sfr-07 the system shall prevent customers from selecting unavailable sizes or colors. product details page">
+      <code>SFR-07</code>
+      <div><p>The system shall prevent customers from selecting unavailable sizes or colors.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Product Details Page" data-text="sfr-08 the system shall validate product options and quantity before adding an item to the cart. product details page">
+      <code>SFR-08</code>
+      <div><p>The system shall validate product options and quantity before adding an item to the cart.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Product Details Page" data-text="sfr-09 the system shall display smart size finder and complete the look when the features are available for the selected product. product details page">
+      <code>SFR-09</code>
+      <div><p>The system shall display Smart Size Finder and Complete the Look when the features are available for the selected product.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Login Page" data-type="SFR"><h3>Login Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Login Page" data-text="sfr-10 the system shall check submitted login details against the stored account information. login page">
+      <code>SFR-10</code>
+      <div><p>The system shall check submitted login details against the stored account information.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Login Page" data-text="sfr-11 the system shall allow access when the credentials are valid and display an error when they are incorrect. login page">
+      <code>SFR-11</code>
+      <div><p>The system shall allow access when the credentials are valid and display an error when they are incorrect.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Register Page" data-type="SFR"><h3>Register Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Register Page" data-text="sfr-12 the system shall check that all required registration fields are completed. register page">
+      <code>SFR-12</code>
+      <div><p>The system shall check that all required registration fields are completed.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="register.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Register Page" data-text="sfr-13 the system shall prevent registration with an email address that is already in use. register page">
+      <code>SFR-13</code>
+      <div><p>The system shall prevent registration with an email address that is already in use.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="register.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Register Page" data-text="sfr-14 the system shall create an account when the submitted information is valid. register page">
+      <code>SFR-14</code>
+      <div><p>The system shall create an account when the submitted information is valid.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="register.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|My Account Page" data-type="SFR"><h3>My Account Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|My Account Page" data-text="sfr-15 the system shall display account information only to the logged-in customer associated with that account. my account page">
+      <code>SFR-15</code>
+      <div><p>The system shall display account information only to the logged-in customer associated with that account.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="account.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|My Account Page" data-text="sfr-16 the system shall save valid changes to personal information and shipping addresses. my account page">
+      <code>SFR-16</code>
+      <div><p>The system shall save valid changes to personal information and shipping addresses.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="account.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|My Account Page" data-text="sfr-17 the system shall verify the customer&#039;s identity before allowing a password change. my account page">
+      <code>SFR-17</code>
+      <div><p>The system shall verify the customer&#039;s identity before allowing a password change.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="account.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Shopping Cart" data-type="SFR"><h3>Shopping Cart</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Shopping Cart" data-text="sfr-18 the system shall display cart items with their selected options, quantities, and current prices. shopping cart">
+      <code>SFR-18</code>
+      <div><p>The system shall display cart items with their selected options, quantities, and current prices.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Shopping Cart" data-text="sfr-19 the system shall update the cart subtotal when quantities change or items are removed. shopping cart">
+      <code>SFR-19</code>
+      <div><p>The system shall update the cart subtotal when quantities change or items are removed.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Shopping Cart" data-text="sfr-20 the system shall check product availability and quantity limits before checkout. shopping cart">
+      <code>SFR-20</code>
+      <div><p>The system shall check product availability and quantity limits before checkout.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Checkout Page" data-type="SFR"><h3>Checkout Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Checkout Page" data-text="sfr-21 the system shall validate the shipping details and other required checkout information. checkout page">
+      <code>SFR-21</code>
+      <div><p>The system shall validate the shipping details and other required checkout information.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Checkout Page" data-text="sfr-22 the system shall calculate the final order total, including product prices, quantities, shipping charges, and applicable discounts. checkout page">
+      <code>SFR-22</code>
+      <div><p>The system shall calculate the final order total, including product prices, quantities, shipping charges, and applicable discounts.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Checkout Page" data-text="sfr-23 the system shall process the selected supported payment method and create an order only after successful processing. checkout page">
+      <code>SFR-23</code>
+      <div><p>The system shall process the selected supported payment method and create an order only after successful processing.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Order Confirmation Page" data-type="SFR"><h3>Order Confirmation Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Order Confirmation Page" data-text="sfr-24 the system shall display the confirmation page after a successful purchase. order confirmation page">
+      <code>SFR-24</code>
+      <div><p>The system shall display the confirmation page after a successful purchase.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="order-confirmation.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Confirmation Page" data-text="sfr-25 the system shall generate or display the order number and save the order details. order confirmation page">
+      <code>SFR-25</code>
+      <div><p>The system shall generate or display the order number and save the order details.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="order-confirmation.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Confirmation Page" data-text="sfr-26 the system shall provide access to the relevant order details and history. order confirmation page">
+      <code>SFR-26</code>
+      <div><p>The system shall provide access to the relevant order details and history.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="order-confirmation.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Wishlist" data-type="SFR"><h3>Wishlist</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Wishlist" data-text="sfr-27 the system shall save wishlist items for the correct customer. wishlist">
+      <code>SFR-27</code>
+      <div><p>The system shall save wishlist items for the correct customer.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="wishlist.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Wishlist" data-text="sfr-28 the system shall retrieve saved wishlist items when the customer returns. wishlist">
+      <code>SFR-28</code>
+      <div><p>The system shall retrieve saved wishlist items when the customer returns.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="wishlist.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Wishlist" data-text="sfr-29 the system shall check product availability before moving a wishlist item to the cart. wishlist">
+      <code>SFR-29</code>
+      <div><p>The system shall check product availability before moving a wishlist item to the cart.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="wishlist.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|My Orders Page" data-type="SFR"><h3>My Orders Page</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|My Orders Page" data-text="sfr-30 the system shall retrieve and display orders associated with the logged-in customer. my orders page">
+      <code>SFR-30</code>
+      <div><p>The system shall retrieve and display orders associated with the logged-in customer.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="orders.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|My Orders Page" data-text="sfr-31 the system shall display each order&#039;s number, date, total amount, status, products, and quantities. my orders page">
+      <code>SFR-31</code>
+      <div><p>The system shall display each order&#039;s number, date, total amount, status, products, and quantities.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="orders.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Order Tracking and Details" data-type="SFR"><h3>Order Tracking and Details</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Tracking and Details" data-text="sfr-32 the system shall display the latest recorded order status and available tracking information. order tracking and details">
+      <code>SFR-32</code>
+      <div><p>The system shall display the latest recorded order status and available tracking information.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="order.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Tracking and Details" data-text="sfr-33 the system shall prevent customers from accessing orders that belong to other accounts. order tracking and details">
+      <code>SFR-33</code>
+      <div><p>The system shall prevent customers from accessing orders that belong to other accounts.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="order.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Tracking and Details" data-text="sfr-34 the system shall update order information when an authorized administrator changes its status. order tracking and details">
+      <code>SFR-34</code>
+      <div><p>The system shall update order information when an authorized administrator changes its status.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="order.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Admin Dashboard" data-type="SFR"><h3>Admin Dashboard</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Admin Dashboard" data-text="sfr-35 the system shall allow only authorized administrators to access the admin dashboard. admin dashboard">
+      <code>SFR-35</code>
+      <div><p>The system shall allow only authorized administrators to access the Admin Dashboard.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Admin Dashboard" data-text="sfr-36 the system shall display available product, order, and customer statistics. admin dashboard">
+      <code>SFR-36</code>
+      <div><p>The system shall display available product, order, and customer statistics.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Admin Dashboard" data-text="sfr-37 the system shall provide access to the product, order, and customer management sections. admin dashboard">
+      <code>SFR-37</code>
+      <div><p>The system shall provide access to the product, order, and customer management sections.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/index.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Product Management" data-type="SFR"><h3>Product Management</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Product Management" data-text="sfr-38 the system shall save new products and valid changes made by administrators. product management">
+      <code>SFR-38</code>
+      <div><p>The system shall save new products and valid changes made by administrators.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Product Management" data-text="sfr-39 the system shall update product prices, descriptions, images, categories, sizes, and colors. product management">
+      <code>SFR-39</code>
+      <div><p>The system shall update product prices, descriptions, images, categories, sizes, and colors.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Product Management" data-text="sfr-40 the system shall update stock quantities and availability when inventory changes. product management">
+      <code>SFR-40</code>
+      <div><p>The system shall update stock quantities and availability when inventory changes.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Product Management" data-text="sfr-41 the system shall save product size charts used by smart size finder. product management">
+      <code>SFR-41</code>
+      <div><p>The system shall save product size charts used by Smart Size Finder.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Order Management" data-type="SFR"><h3>Order Management</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Management" data-text="sfr-42 the system shall retrieve and display customer orders and their details for authorized administrators. order management">
+      <code>SFR-42</code>
+      <div><p>The system shall retrieve and display customer orders and their details for authorized administrators.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/orders.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Management" data-text="sfr-43 the system shall save order status changes and make the updated information available to the relevant customer. order management">
+      <code>SFR-43</code>
+      <div><p>The system shall save order status changes and make the updated information available to the relevant customer.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/orders.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Order Management" data-text="sfr-44 the system shall maintain the correct customer, product, quantity, and price information for each order. order management">
+      <code>SFR-44</code>
+      <div><p>The system shall maintain the correct customer, product, quantity, and price information for each order.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/orders.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Customer Management" data-type="SFR"><h3>Customer Management</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Customer Management" data-text="sfr-45 the system shall retrieve and display registered customer information for authorized administrators. customer management">
+      <code>SFR-45</code>
+      <div><p>The system shall retrieve and display registered customer information for authorized administrators.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/customers.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Customer Management" data-text="sfr-46 the system shall allow permitted changes to customer records and account status. customer management">
+      <code>SFR-46</code>
+      <div><p>The system shall allow permitted changes to customer records and account status.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/customers.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Customer Management" data-text="sfr-47 the system shall maintain accurate links between customer accounts and their orders. customer management">
+      <code>SFR-47</code>
+      <div><p>The system shall maintain accurate links between customer accounts and their orders.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/customers.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Smart Size Finder" data-type="SFR"><h3>Smart Size Finder</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Smart Size Finder" data-text="sfr-48 the system shall compare customer measurements with the selected product&#039;s size chart. smart size finder">
+      <code>SFR-48</code>
+      <div><p>The system shall compare customer measurements with the selected product&#039;s size chart.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Smart Size Finder" data-text="sfr-49 the system shall recommend a suitable size based on the comparison and available sizes. smart size finder">
+      <code>SFR-49</code>
+      <div><p>The system shall recommend a suitable size based on the comparison and available sizes.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Smart Size Finder" data-text="sfr-50 the system shall notify the customer when the provided information is insufficient to make a recommendation. smart size finder">
+      <code>SFR-50</code>
+      <div><p>The system shall notify the customer when the provided information is insufficient to make a recommendation.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Smart Size Finder" data-text="sfr-51 the system shall use the selected size when adding the product to the cart and protect measurement information from unauthorized access. smart size finder">
+      <code>SFR-51</code>
+      <div><p>The system shall use the selected size when adding the product to the cart and protect measurement information from unauthorized access.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+        <div class="req-group" data-group="SFR|Complete the Look" data-type="SFR"><h3>Complete the Look</h3><span>SFR</span></div>
+        <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Complete the Look" data-text="sfr-52 the system shall identify matching products based on attributes such as category, color, style, or occasion. complete the look">
+      <code>SFR-52</code>
+      <div><p>The system shall identify matching products based on attributes such as category, color, style, or occasion.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Complete the Look" data-text="sfr-53 the system shall display recommended products with their images, names, and current prices. complete the look">
+      <code>SFR-53</code>
+      <div><p>The system shall display recommended products with their images, names, and current prices.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Complete the Look" data-text="sfr-54 the system shall exclude unavailable products from recommendations. complete the look">
+      <code>SFR-54</code>
+      <div><p>The system shall exclude unavailable products from recommendations.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="demo" data-group="SFR|Complete the Look" data-text="sfr-55 the system shall add selected recommended products to the cart and update the total price. complete the look">
+      <code>SFR-55</code>
+      <div><p>The system shall add selected recommended products to the cart and update the total price.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="SFR" data-status="ui" data-group="SFR|Complete the Look" data-text="sfr-56 the system shall calculate and display the combined price of the selected outfit items. complete the look">
+      <code>SFR-56</code>
+      <div><p>The system shall calculate and display the combined price of the selected outfit items.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Performance" data-type="NFR"><h3>Performance</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Performance" data-text="nfr-01 the main pages should load within 3 seconds under normal conditions. performance">
+      <code>NFR-01</code>
+      <div><p>The main pages should load within 3 seconds under normal conditions.</p><small>Pages are light (no frameworks); the footer shows the measured load time.</small></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Performance" data-text="nfr-02 product search results should appear within 3 seconds. performance">
+      <code>NFR-02</code>
+      <div><p>Product search results should appear within 3 seconds.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Performance" data-text="nfr-03 cart updates and price calculations should finish within 2 seconds. performance">
+      <code>NFR-03</code>
+      <div><p>Cart updates and price calculations should finish within 2 seconds.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Performance" data-text="nfr-04 the system should respond to customer actions without unnecessary delays. performance">
+      <code>NFR-04</code>
+      <div><p>The system should respond to customer actions without unnecessary delays.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="backend" data-group="NFR|Performance" data-text="nfr-05 the website should support multiple users without major performance problems. performance">
+      <code>NFR-05</code>
+      <div><p>The website should support multiple users without major performance problems.</p><small>Needs load testing once the site is hosted.</small></div>
+      <span class="st-chip backend">Needs server / hosting</span>
+      <a class="btn ghost small" href="index.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Security" data-type="NFR"><h3>Security</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Security" data-text="nfr-06 customers shall log in before accessing protected account features. security">
+      <code>NFR-06</code>
+      <div><p>Customers shall log in before accessing protected account features.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Security" data-text="nfr-07 only authorized administrators shall access administrative functions. security">
+      <code>NFR-07</code>
+      <div><p>Only authorized administrators shall access administrative functions.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="backend" data-group="NFR|Security" data-text="nfr-08 passwords shall be stored using a secure hashing method. security">
+      <code>NFR-08</code>
+      <div><p>Passwords shall be stored using a secure hashing method.</p><small>Demo hashes in the browser (SHA-256). In PHP use password_hash() / password_verify().</small></div>
+      <span class="st-chip backend">Needs server / hosting</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Security" data-text="nfr-09 the system shall validate submitted information to reduce invalid or harmful requests. security">
+      <code>NFR-09</code>
+      <div><p>The system shall validate submitted information to reduce invalid or harmful requests.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="backend" data-group="NFR|Security" data-text="nfr-10 the website shall use https to protect information during transmission. security">
+      <code>NFR-10</code>
+      <div><p>The website shall use HTTPS to protect information during transmission.</p><small>Enable HTTPS on the hosting server (certificate).</small></div>
+      <span class="st-chip backend">Needs server / hosting</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Security" data-text="nfr-11 customers shall not be able to access or change another customer&#039;s private information. security">
+      <code>NFR-11</code>
+      <div><p>Customers shall not be able to access or change another customer&#039;s private information.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Security" data-text="nfr-12 the system shall manage user sessions securely and prevent access through expired or invalid sessions. security">
+      <code>NFR-12</code>
+      <div><p>The system shall manage user sessions securely and prevent access through expired or invalid sessions.</p><small>Sessions expire after 30 minutes of inactivity.</small></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="login.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Usability" data-type="NFR"><h3>Usability</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Usability" data-text="nfr-13 the website shall have clear and consistent navigation across its pages. usability">
+      <code>NFR-13</code>
+      <div><p>The website shall have clear and consistent navigation across its pages.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Usability" data-text="nfr-14 forms and buttons shall have clear labels and instructions. usability">
+      <code>NFR-14</code>
+      <div><p>Forms and buttons shall have clear labels and instructions.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Usability" data-text="nfr-15 the system shall display understandable error messages when an operation fails. usability">
+      <code>NFR-15</code>
+      <div><p>The system shall display understandable error messages when an operation fails.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Usability" data-text="nfr-16 customers should be able to complete common shopping tasks in a few simple steps. usability">
+      <code>NFR-16</code>
+      <div><p>Customers should be able to complete common shopping tasks in a few simple steps.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Usability" data-text="nfr-17 the website shall use a consistent design for pages, buttons, and forms. usability">
+      <code>NFR-17</code>
+      <div><p>The website shall use a consistent design for pages, buttons, and forms.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Usability" data-text="nfr-18 text shall be easy to read, and interactive controls shall be easy to use. usability">
+      <code>NFR-18</code>
+      <div><p>Text shall be easy to read, and interactive controls shall be easy to use.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Reliability and Availability" data-type="NFR"><h3>Reliability and Availability</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Reliability and Availability" data-text="nfr-19 the system shall keep product, customer, cart, and order information consistent. reliability and availability">
+      <code>NFR-19</code>
+      <div><p>The system shall keep product, customer, cart, and order information consistent.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Reliability and Availability" data-text="nfr-20 the system shall not confirm an order if the required processing steps fail. reliability and availability">
+      <code>NFR-20</code>
+      <div><p>The system shall not confirm an order if the required processing steps fail.</p><small>Try card 4000 0000 0000 0002 at checkout: payment fails and no order is created.</small></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Reliability and Availability" data-text="nfr-21 the system shall check product availability before accepting a purchase. reliability and availability">
+      <code>NFR-21</code>
+      <div><p>The system shall check product availability before accepting a purchase.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Reliability and Availability" data-text="nfr-22 the system should display useful error messages when a service is unavailable. reliability and availability">
+      <code>NFR-22</code>
+      <div><p>The system should display useful error messages when a service is unavailable.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="backend" data-group="NFR|Reliability and Availability" data-text="nfr-23 the system should support regular backups of important data. reliability and availability">
+      <code>NFR-23</code>
+      <div><p>The system should support regular backups of important data.</p><small>Schedule database backups on the server.</small></div>
+      <span class="st-chip backend">Needs server / hosting</span>
+      <a class="btn ghost small" href="checkout.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Data Integrity and Accuracy" data-type="NFR"><h3>Data Integrity and Accuracy</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Data Integrity and Accuracy" data-text="nfr-24 the system shall check required fields before saving account, product, or checkout information. data integrity and accuracy">
+      <code>NFR-24</code>
+      <div><p>The system shall check required fields before saving account, product, or checkout information.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Data Integrity and Accuracy" data-text="nfr-25 product prices and stock quantities shall remain accurate across product, cart, and checkout pages. data integrity and accuracy">
+      <code>NFR-25</code>
+      <div><p>Product prices and stock quantities shall remain accurate across product, cart, and checkout pages.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Data Integrity and Accuracy" data-text="nfr-26 order totals shall be calculated correctly using product prices, quantities, shipping charges, and discounts. data integrity and accuracy">
+      <code>NFR-26</code>
+      <div><p>Order totals shall be calculated correctly using product prices, quantities, shipping charges, and discounts.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Data Integrity and Accuracy" data-text="nfr-27 each order shall remain linked to the correct customer account. data integrity and accuracy">
+      <code>NFR-27</code>
+      <div><p>Each order shall remain linked to the correct customer account.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Data Integrity and Accuracy" data-text="nfr-28 the system shall reject invalid quantities and unsupported product options. data integrity and accuracy">
+      <code>NFR-28</code>
+      <div><p>The system shall reject invalid quantities and unsupported product options.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="cart.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Compatibility and Responsive Design" data-type="NFR"><h3>Compatibility and Responsive Design</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Compatibility and Responsive Design" data-text="nfr-29 the website should work on current versions of commonly used web browsers. compatibility and responsive design">
+      <code>NFR-29</code>
+      <div><p>The website should work on current versions of commonly used web browsers.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Compatibility and Responsive Design" data-text="nfr-30 the website shall support desktop, tablet, and mobile screen sizes. compatibility and responsive design">
+      <code>NFR-30</code>
+      <div><p>The website shall support desktop, tablet, and mobile screen sizes.</p><small>Resize the browser: layout switches between desktop, tablet and mobile.</small></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Compatibility and Responsive Design" data-text="nfr-31 navigation, product information, and purchasing controls shall remain usable on smaller screens. compatibility and responsive design">
+      <code>NFR-31</code>
+      <div><p>Navigation, product information, and purchasing controls shall remain usable on smaller screens.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="shop.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Maintainability and Scalability" data-type="NFR"><h3>Maintainability and Scalability</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Maintainability and Scalability" data-text="nfr-32 the system should be organized into clear sections to make testing and maintenance easier. maintainability and scalability">
+      <code>NFR-32</code>
+      <div><p>The system should be organized into clear sections to make testing and maintenance easier.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Maintainability and Scalability" data-text="nfr-33 product categories, sizes, colors, and recommendation rules should be easy to update without redesigning the whole website. maintainability and scalability">
+      <code>NFR-33</code>
+      <div><p>Product categories, sizes, colors, and recommendation rules should be easy to update without redesigning the whole website.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="admin/products.html">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Smart Size Finder" data-type="NFR"><h3>Smart Size Finder</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Smart Size Finder" data-text="nfr-34 size recommendations should appear within 2 seconds after valid information is submitted under normal conditions. smart size finder">
+      <code>NFR-34</code>
+      <div><p>Size recommendations should appear within 2 seconds after valid information is submitted under normal conditions.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="ui" data-group="NFR|Smart Size Finder" data-text="nfr-35 the feature shall provide clear measurement labels, units, and instructions. smart size finder">
+      <code>NFR-35</code>
+      <div><p>The feature shall provide clear measurement labels, units, and instructions.</p></div>
+      <span class="st-chip ui">In the front end</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Smart Size Finder" data-text="nfr-36 size recommendations shall be based on the selected product&#039;s size chart and the customer&#039;s measurements. smart size finder">
+      <code>NFR-36</code>
+      <div><p>Size recommendations shall be based on the selected product&#039;s size chart and the customer&#039;s measurements.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Smart Size Finder" data-text="nfr-37 customer measurement information shall be protected from unauthorized access. smart size finder">
+      <code>NFR-37</code>
+      <div><p>Customer measurement information shall be protected from unauthorized access.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#size-finder">Open page</a>
+    </div>
+        <div class="req-group" data-group="NFR|Complete the Look" data-type="NFR"><h3>Complete the Look</h3><span>NFR</span></div>
+        <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Complete the Look" data-text="nfr-38 outfit recommendations should appear within 3 seconds under normal conditions. complete the look">
+      <code>NFR-38</code>
+      <div><p>Outfit recommendations should appear within 3 seconds under normal conditions.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Complete the Look" data-text="nfr-39 recommended products shall display current prices and availability. complete the look">
+      <code>NFR-39</code>
+      <div><p>Recommended products shall display current prices and availability.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Complete the Look" data-text="nfr-40 recommendations shall use a clear layout that makes products easy to compare and select. complete the look">
+      <code>NFR-40</code>
+      <div><p>Recommendations shall use a clear layout that makes products easy to compare and select.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+      <div class="req-list-item req" data-type="NFR" data-status="demo" data-group="NFR|Complete the Look" data-text="nfr-41 the system shall check product availability when items are added to the cart and before order confirmation. complete the look">
+      <code>NFR-41</code>
+      <div><p>The system shall check product availability when items are added to the cart and before order confirmation.</p></div>
+      <span class="st-chip demo">Simulated in browser</span>
+      <a class="btn ghost small" href="product.html?id=2#complete-look">Open page</a>
+    </div>
+    <div class="empty" id="reqEmpty" hidden><h3>No requirements match</h3><p class="muted">Try a different search.</p></div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+      <p class="muted">Everyday clothing, sized right and styled together. Built as a Software Engineering project.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="shop.html">All products</a>
+      <a href="shop.html?cat=Tops">Tops</a>
+      <a href="shop.html?cat=Bottoms">Bottoms</a>
+      <a href="shop.html?cat=Outerwear">Outerwear</a>
+    </div>
+    <div>
+      <h4>Account</h4>
+      <a href="account.html">My account</a>
+      <a href="orders.html">My orders</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <div>
+      <h4>Project</h4>
+      <a href="requirements.html">SRS coverage</a>
+      <a href="admin/index.html">Admin dashboard</a>
+      <label class="req-toggle"><input type="checkbox" id="reqToggle"> Show requirement tags</label>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 THREAD · Clothing Management System</span>
+    <span class="muted">Demo data is stored in your browser only.</span>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/seed.js?v=2.3"></script>
+<script src="assets/js/core.js?v=2.3"></script>
+<script src="assets/js/requirements.js?v=2.3"></script>
+</body>
+</html>
