@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<div class="container"><h2 class="title">Your cart</h2><div id="items"></div><div id="sum"></div></div>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script>
+<script>
+function draw(){
+  const c=Cart.get(), el=document.getElementById("items");
+  if(!c.length){el.innerHTML='<p class="empty">Your cart is empty. <a href="shop.html" style="color:var(--accent)">Start shopping</a></p>';document.getElementById("sum").innerHTML="";return}
+  el.innerHTML=c.map(i=>{const p=PRODUCTS.find(p=>p.id===i.id);return '<div class="cart-row"><div class="thumb" style="background:'+p.color+'">'+p.emoji+'</div><div class="info"><strong>'+p.name+'</strong><div>$'+p.price.toFixed(2)+'</div></div><div class="qty"><button data-d="-1" data-id="'+p.id+'">−</button><span>'+i.qty+'</span><button data-d="1" data-id="'+p.id+'">+</button></div><button class="btn ghost" data-rm="'+p.id+'">Remove</button></div>'}).join("");
+  document.getElementById("sum").innerHTML='<div class="summary">Total: <strong>$'+Cart.total().toFixed(2)+'</strong><br><br><a class="btn" href="checkout.html">Checkout</a></div>';
+}
+document.addEventListener("click",e=>{
+  if(e.target.dataset.d){Cart.change(+e.target.dataset.id,+e.target.dataset.d);draw()}
+  if(e.target.dataset.rm){Cart.remove(+e.target.dataset.rm);draw()}
+});
+draw();
+</script></body></html>

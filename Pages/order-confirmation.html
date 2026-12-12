@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<div class="container empty"><h2 style="color:var(--ink)">🎉 Thank you for your order!</h2><p>Your order number is <strong id="id"></strong></p><br><a class="btn" id="t">Track order</a> <a class="btn ghost" href="shop.html">Keep shopping</a></div>
+<script>const id=new URLSearchParams(location.search).get("id");document.getElementById("id").textContent=id;document.getElementById("t").href="order-tracking.html?id="+id</script></body></html>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script><script src="../JS/auth.js"></script><script src="../JS/orders.js"></script><script src="../JS/wishlist.js"></script>

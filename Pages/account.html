@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<div class="container"><h2 class="title">My account</h2><div class="box" id="info"></div><p style="margin-top:20px"><a class="btn" href="my-orders.html">My orders</a> <a class="btn ghost" href="wishlist.html">Wishlist</a> <button class="btn ghost" id="out">Logout</button></p></div>
+<script>Auth.guard();const u=Auth.current();document.getElementById("info").innerHTML="<strong>"+u.name+"</strong><br>"+u.email;
+document.getElementById("out").onclick=()=>{Auth.logout();location.href="login.html"}</script></body></html>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script><script src="../JS/auth.js"></script><script src="../JS/orders.js"></script><script src="../JS/wishlist.js"></script>

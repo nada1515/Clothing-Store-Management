@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<div class="container"><h2 class="title" style="text-align:center">Login</h2><form class="form" id="f"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" required><div class="err" id="err"></div><button class="btn">Login</button><p style="margin-top:12px">No account? <a href="register.html" style="color:var(--accent)">Register</a></p></form></div>
+<script>if(Auth.current())location.href="account.html";
+document.getElementById("f").onsubmit=e=>{e.preventDefault();const f=e.target;
+if(Auth.login(f.email.value,f.password.value))location.href=Auth.current().admin?"../Admin/dashboard.html":"account.html";else document.getElementById("err").textContent="Wrong email or password."}</script></body></html>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script><script src="../JS/auth.js"></script><script src="../JS/orders.js"></script><script src="../JS/wishlist.js"></script>

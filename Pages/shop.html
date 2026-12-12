@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<div class="container"><h2 class="title">Shop</h2>
+<div class="filters"><input id="q" placeholder="Search products..."><span id="chips"></span></div>
+<div class="grid" id="grid" style="margin-top:20px"></div></div>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script>
+<script>
+let cat="All",q="";
+const cats=["All",...new Set(PRODUCTS.map(p=>p.category))];
+function draw(){
+  document.getElementById("chips").innerHTML=cats.map(c=>'<button class="chip '+(c===cat?"on":"")+'" data-cat="'+c+'">'+c+'</button> ').join("");
+  const list=PRODUCTS.filter(p=>(cat==="All"||p.category===cat)&&p.name.toLowerCase().includes(q));
+  document.getElementById("grid").innerHTML=list.length?list.map(productCard).join(""):'<p class="empty">No products found.</p>';
+}
+document.addEventListener("click",e=>{if(e.target.dataset.cat){cat=e.target.dataset.cat;draw()}});
+document.getElementById("q").addEventListener("input",e=>{q=e.target.value.toLowerCase();draw()});
+draw();
+</script></body></html>

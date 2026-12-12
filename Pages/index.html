@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<section class="hero"><div class="container"><h1>Dress well. Effortlessly.</h1><p>New season essentials, made to last.</p><a class="btn" href="shop.html">Shop the collection</a></div></section>
+<div class="container"><h2 class="title">Featured</h2><div class="grid" id="featured"></div></div>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script>
+<script>document.getElementById("featured").innerHTML=PRODUCTS.slice(0,4).map(productCard).join("")</script></body></html>

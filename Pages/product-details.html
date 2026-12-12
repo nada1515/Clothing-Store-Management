@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Threadly</title><link rel="stylesheet" href="../CSS/style.css"></head><body><div id="site-header"></div>
+<div class="container" id="main"></div>
+<script src="../JS/smart-size-finder.js"></script><script src="../JS/complete-the-look.js"></script>
+<script>const p=PRODUCTS.find(x=>x.id===+new URLSearchParams(location.search).get("id")),m=document.getElementById("main");
+if(!p)m.innerHTML='<p class="empty">Product not found.</p>';else{
+m.innerHTML=`<div class="two"><div class="big" style="background:${p.color}">${p.emoji}</div><div><div class="cat" style="color:var(--muted)">${p.category}</div><h1>${p.name}</h1><h2 style="margin:8px 0 16px">$${p.price.toFixed(2)}</h2><button class="btn" data-add="${p.id}">Add to cart</button> <button class="btn ghost" id="w"></button><div class="box" id="sf"></div></div></div><h2 class="title">Complete the look</h2><div class="grid" id="ctl"></div>`;
+SizeFinder.mount(document.getElementById("sf"));CompleteLook.render(p,document.getElementById("ctl"));
+const w=document.getElementById("w"),s=()=>w.textContent=Wish.has(p.id)?"♥ Saved":"♡ Wishlist";s();w.onclick=()=>{Wish.toggle(p.id);s()}}</script></body></html>
+<div id="site-footer"></div><script src="../JS/products.js"></script><script src="../JS/cart.js"></script><script src="../JS/main.js"></script><script src="../JS/auth.js"></script><script src="../JS/orders.js"></script><script src="../JS/wishlist.js"></script>
