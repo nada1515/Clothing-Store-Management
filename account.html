@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My account · THREAD</title>
+<meta name="description" content="THREAD – Clothing Management System">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1A1A'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2.3">
+</head>
+<body data-page="account" data-require="user" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="promo-bar" data-req="UFR-02">Free shipping over EGP 1,500 · Use code <b>WELCOME10</b> for 10% off your first order</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-row">
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="index.html" data-req="UFR-01"><span class="logo-mark">T</span>THREAD</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation" data-req="NFR-13">
+      <a href="index.html" class="" >Home</a>      <a href="shop.html" class="" >Shop</a> <a href="wishlist.html" class="" >Wishlist</a>
+      <button class="icon-btn side-menu-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-auth-mobile" data-auth-links></div>
+    </nav>
+
+    <form class="header-search" action="shop.html" method="get" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Search products" aria-label="Search products">
+    </form>
+
+    <div class="nav-actions">
+      <div class="auth-links" data-auth-links></div>
+      <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount" hidden>0</span>
+      </a>
+      <button class="icon-btn side-menu-btn mobile-side-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="container page-head">
+  <div class="crumbs"><a href="index.html">Home</a> / My account</div>
+  <h1>My account</h1>
+  <p class="muted" id="hello"></p>
+</div>
+<div class="container" style="padding-bottom:72px;max-width:900px">
+  <div class="tabs" role="tablist">
+    <button class="on" data-tab="profile" role="tab">Personal info</button>
+    <button data-tab="addresses" role="tab">Shipping addresses</button>
+    <button data-tab="security" role="tab">Password</button>
+  </div>
+
+  <section id="tab-profile" class="card" data-req="UFR-19">
+    <h3>Personal information</h3>
+    <form id="profileForm" novalidate>
+      <div class="grid-2">
+        <div class="field"><label for="pName">Full name</label><input type="text" id="pName" required><div class="err"></div></div>
+        <div class="field"><label for="pPhone">Mobile number</label><input type="tel" id="pPhone" required><div class="err"></div></div>
+      </div>
+      <div class="field"><label for="pEmail">Email address</label><input type="email" id="pEmail" disabled><div class="hint">Your email is your login and can't be changed here.</div></div>
+      <button class="btn primary" type="submit">Save changes</button>
+    </form>
+  </section>
+
+  <section id="tab-addresses" hidden data-req="UFR-20">
+    <div class="row between" style="margin-bottom:16px"><h3 style="margin:0">Saved addresses</h3></div>
+    <div class="addr-grid" id="addrGrid"></div>
+  </section>
+
+  <section id="tab-security" class="card" hidden data-req="UFR-21">
+    <h3>Change password</h3>
+    <p class="muted small">For your security we verify your current password before making a change.</p>
+    <form id="pwForm" novalidate style="max-width:420px">
+      <div class="field"><label for="cur">Current password</label><input type="password" id="cur" autocomplete="current-password"><div class="err"></div></div>
+      <div class="field"><label for="new">New password</label><input type="password" id="new" autocomplete="new-password"><div class="strength" id="strength"><i></i><i></i><i></i><i></i></div><div class="hint">At least 8 characters, with a letter and a number.</div><div class="err"></div></div>
+      <div class="field"><label for="conf">Confirm new password</label><input type="password" id="conf" autocomplete="new-password"><div class="err"></div></div>
+      <div id="pwMsg"></div>
+      <button class="btn primary" type="submit">Update password</button>
+    </form>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+      <p class="muted">Everyday clothing, sized right and styled together.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="shop.html">All products</a>
+      <a href="shop.html?cat=Tops">Tops</a>
+      <a href="shop.html?cat=Bottoms">Bottoms</a>
+      <a href="shop.html?cat=Outerwear">Outerwear</a>
+    </div>
+    <div>
+      <h4>Account</h4>
+      <a href="account.html">My account</a>
+      <a href="orders.html">My orders</a>
+      <a href="track-order.html">Track your order</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <div>
+      <h4>Project</h4>
+      <a href="admin/index.html">Admin dashboard</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 THREAD · Clothing Management System</span>
+    <span class="muted">Demo data is stored in your browser only.</span>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/seed.js?v=2.3"></script>
+<script src="assets/js/core.js?v=2.3"></script>
+<script src="assets/js/account.js?v=2.3"></script>
+</body>
+</html>

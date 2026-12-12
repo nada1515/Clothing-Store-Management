@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Website",
+      "type": "shell",
+      "command": "cmd /c start http://localhost:8080/index.html",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Start Server",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File .\\server.ps1 -Port 8080",
+      "problemMatcher": []
+    }
+  ]
+}

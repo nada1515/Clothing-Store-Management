@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track your order · THREAD</title>
+<meta name="description" content="THREAD – Track your order status">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1A1A'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2.3">
+</head>
+<body data-page="track-order" data-require="" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="promo-bar">Free shipping over EGP 1,500 · Use code <b>WELCOME10</b> for 10% off your first order</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-row">
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" class="" >Home</a>      <a href="shop.html" class="" >Shop</a> <a href="wishlist.html" class="" >Wishlist</a>
+      <button class="icon-btn side-menu-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-auth-mobile" data-auth-links></div>
+    </nav>
+
+    <form class="header-search" action="shop.html" method="get" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Search products" aria-label="Search products">
+    </form>
+
+    <div class="nav-actions">
+      <div class="auth-links" data-auth-links></div>
+      <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount" hidden>0</span>
+      </a>
+      <button class="icon-btn side-menu-btn mobile-side-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="container page-head">
+  <div class="crumbs"><a href="index.html">Home</a> / Track your order</div>
+  <h1>Track your order</h1>
+  <p class="muted">Enter your order number and the email address used at checkout to see your order's current status.</p>
+</div>
+
+<div class="container" style="max-width:680px;padding-bottom:72px">
+
+  <div class="card" style="margin-bottom:28px">
+    <form id="trackForm" novalidate>
+      <div class="grid-2" style="margin-bottom:4px">
+        <div class="field">
+          <label for="trackOrderId">Order number</label>
+          <input type="text" id="trackOrderId" placeholder="e.g. 1001" inputmode="numeric" autocomplete="off">
+          <div class="err" id="errOrderId"></div>
+        </div>
+        <div class="field">
+          <label for="trackVerify">Email address or phone number</label>
+          <input type="text" id="trackVerify" placeholder="you@example.com or 01012345678" autocomplete="email">
+          <div class="err" id="errVerify"></div>
+        </div>
+      </div>
+      <div id="trackMsg"></div>
+      <button class="btn primary" type="submit" style="margin-top:8px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="flex:none"><rect x="2" y="7" width="13" height="10" rx="1"/><path d="M15 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+        Find my order
+      </button>
+    </form>
+  </div>
+
+  <div id="trackResult" style="display:none"></div>
+
+  <div class="card" style="margin-top:28px;background:var(--surface-2);border-style:dashed">
+    <h4 style="margin-bottom:8px">Logged-in customers</h4>
+    <p class="muted" style="font-size:.9rem;margin:0">If you have an account, you can also view all your orders and full tracking details from <a href="orders.html" style="color:var(--accent-d);font-weight:600">My orders</a>.</p>
+  </div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+      <p class="muted">Everyday clothing, sized right and styled together.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="shop.html">All products</a>
+      <a href="shop.html?cat=Tops">Tops</a>
+      <a href="shop.html?cat=Bottoms">Bottoms</a>
+      <a href="shop.html?cat=Outerwear">Outerwear</a>
+    </div>
+    <div>
+      <h4>Account</h4>
+      <a href="account.html">My account</a>
+      <a href="orders.html">My orders</a>
+      <a href="track-order.html">Track your order</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <div>
+      <h4>Project</h4>
+      <a href="admin/index.html">Admin dashboard</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 THREAD · Clothing Management System</span>
+    <span class="muted">Demo data is stored in your browser only.</span>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/seed.js?v=2.3"></script>
+<script src="assets/js/core.js?v=2.3"></script>
+<script>
+/* Track Every Order – public order lookup (no login required)
+   Matches by order ID + email. Shows status, timeline, carrier info. */
+(function () {
+  'use strict';
+  const { qs, esc, money, fmtDate, art, media, pill, orders, STATUSES } = CMS;
+  const form = qs('#trackForm');
+  const result = qs('#trackResult');
+  const msgEl = qs('#trackMsg');
+  const fmtTime = iso => new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+
+  function showMsg(html) { msgEl.innerHTML = html; }
+  function clearMsg() { msgEl.innerHTML = ''; }
+
+  // Pre-fill from URL params if any
+  const params = new URLSearchParams(location.search);
+  if (params.get('id')) qs('#trackOrderId').value = params.get('id');
+  if (params.get('email')) qs('#trackVerify').value = params.get('email');
+  else if (params.get('phone')) qs('#trackVerify').value = params.get('phone');
+  else if (CMS.user() && CMS.user().email) qs('#trackVerify').value = CMS.user().email;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearMsg();
+    result.style.display = 'none';
+
+    const rawId = qs('#trackOrderId').value.trim().replace(/^#/, '');
+    const verifyInput = qs('#trackVerify').value.trim();
+    let valid = true;
+
+    // Validate order ID
+    const errId = qs('#errOrderId');
+    const errVerify = qs('#errVerify');
+    errId.textContent = '';
+    errVerify.textContent = '';
+    qs('#trackOrderId').closest('.field').classList.remove('invalid');
+    qs('#trackVerify').closest('.field').classList.remove('invalid');
+
+    if (!rawId || isNaN(+rawId) || +rawId < 1) {
+      errId.textContent = 'Please enter a valid order number (e.g. 1001).';
+      qs('#trackOrderId').closest('.field').classList.add('invalid');
+      valid = false;
+    }
+    if (!verifyInput) {
+      errVerify.textContent = 'Please enter your email address or phone number.';
+      qs('#trackVerify').closest('.field').classList.add('invalid');
+      valid = false;
+    }
+    if (!valid) return;
+
+    const orderId = +rawId;
+    const all = orders.all();
+    const o = all.find(x => x.id === orderId);
+
+    if (!o) {
+      showMsg('<div class="alert error" role="alert">We couldn\'t find order #' + esc(String(orderId)) + '. Please check the number and try again.</div>');
+      return;
+    }
+
+    const cleanVerify = verifyInput.toLowerCase().replace(/\s|-/g, '');
+    const matchesEmail = o.email && o.email.toLowerCase() === verifyInput.toLowerCase();
+    const orderPhone = ((o.address && o.address.phone) || '').replace(/\s|-/g, '');
+    const matchesPhone = cleanVerify.length >= 6 && orderPhone && (orderPhone === cleanVerify || orderPhone.endsWith(cleanVerify) || cleanVerify.endsWith(orderPhone));
+
+    if (!matchesEmail && !matchesPhone) {
+      showMsg('<div class="alert error" role="alert">The email or phone number doesn\'t match our records for order #' + esc(String(orderId)) + '. Please check and try again.</div>');
+      return;
+    }
+
+    // Order found — render it
+    const idx = STATUSES.indexOf(o.status);
+    const cancelled = o.status === 'Cancelled';
+    const trackHtml = cancelled
+      ? '<div class="alert error">This order was cancelled. Any payment will be refunded to your original payment method.</div>'
+      : '<div class="track" aria-label="Order progress">' + STATUSES.map((s, i) =>
+          '<div class="tstep ' + (i <= idx ? 'done' : '') + ' ' + (i === idx ? 'now' : '') + '"><i>' + (i < idx || o.status === 'Delivered' ? '✓' : i + 1) + '</i>' + esc(s) + '</div>'
+        ).join('') + '</div>';
+
+    // Thumbnail helper (works without login)
+    const thumb = item => {
+      const p = CMS.product(item.pid) || { type: item.type, name: item.name, colors: [{ hex: item.colorHex || '#cfc7b8' }] };
+      return media(p, item.colorHex || '#cfc7b8');
+    };
+
+    const itemsRows = o.items.map(i =>
+      '<tr><td><span class="thumb-sm">' + thumb(i) + '</span>' + esc(i.name) +
+      '<br><span class="muted small" style="padding-left:54px">' + esc(i.color) + ' · Size ' + esc(i.size) + '</span></td>' +
+      '<td>' + i.qty + '</td><td>' + money(i.price * i.qty) + '</td></tr>'
+    ).join('');
+
+    result.style.display = 'block';
+    result.innerHTML =
+      '<div class="card" style="margin-bottom:20px">' +
+        '<div class="row between wrap gap" style="margin-bottom:16px">' +
+          '<div><div class="small muted">Order number</div><h2 style="margin:0">#' + o.id + '</h2></div>' +
+          pill(o.status) +
+        '</div>' +
+        '<dl class="kv" style="margin-bottom:18px">' +
+          '<dt>Date</dt><dd>' + fmtDate(o.date) + '</dd>' +
+          '<dt>Email</dt><dd>' + esc(o.email) + '</dd>' +
+          '<dt>Payment</dt><dd>' + esc(o.payment) + '</dd>' +
+          '<dt>Ship to</dt><dd>' + esc(o.address.name) + ', ' + esc(o.address.city) + '</dd>' +
+        '</dl>' +
+        '<h3 style="margin-bottom:12px">Order status</h3>' +
+        trackHtml +
+        '<div class="alert info" style="margin:16px 0 0">' +
+          (o.trackingNo
+            ? '<span><b>' + esc(o.carrier) + '</b> · Tracking number <b>' + esc(o.trackingNo) + '</b></span>'
+            : '<span>A tracking number will appear here once your order has shipped.</span>') +
+        '</div>' +
+      '</div>' +
+      '<div class="card" style="margin-bottom:20px">' +
+        '<h3 style="margin-bottom:12px">Items ordered</h3>' +
+        '<div class="table-wrap"><table class="tbl"><thead><tr><th>Product</th><th>Qty</th><th>Total</th></tr></thead><tbody>' +
+        itemsRows + '</tbody></table></div>' +
+        '<div style="max-width:280px;margin-left:auto;margin-top:14px">' +
+          (o.discount ? '<div class="sum-row"><span>Discount (' + esc(o.promo) + ')</span><span class="good">− ' + money(o.discount) + '</span></div>' : '') +
+          '<div class="sum-row"><span>Shipping</span><span>' + (o.shipping ? money(o.shipping) : 'Free') + '</span></div>' +
+          '<div class="sum-row total"><span>Total</span><span>' + money(o.total) + '</span></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="card">' +
+        '<h3 style="margin-bottom:12px">Status history</h3>' +
+        '<ul class="timeline">' +
+          o.history.slice().reverse().map(h =>
+            '<li><b>' + esc(h.status) + '</b><div class="small muted">' + fmtTime(h.at) + (h.note ? ' · ' + esc(h.note) : '') + '</div></li>'
+          ).join('') +
+        '</ul>' +
+        '<div style="margin-top:16px">' +
+          (CMS.user()
+            ? '<a class="btn ghost small" href="order.html?id=' + o.id + '">View full order details</a>'
+            : '<a class="btn ghost small" href="login.html">Log in to see full details</a>') +
+        '</div>' +
+      '</div>';
+
+    result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // Auto-submit if URL params provided
+  if (params.get('id') && params.get('email')) {
+    setTimeout(() => form.dispatchEvent(new Event('submit', { cancelable: true })), 200);
+  }
+})();
+</script>
+</body>
+</html>
+

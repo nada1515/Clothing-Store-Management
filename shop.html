@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop · THREAD</title>
+<meta name="description" content="THREAD – Clothing Management System">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1A1A'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2.3">
+</head>
+<body data-page="shop" data-require="" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="promo-bar" data-req="UFR-02">Free shipping over EGP 1,500 · Use code <b>WELCOME10</b> for 10% off your first order</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-row">
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="index.html" data-req="UFR-01"><span class="logo-mark">T</span>THREAD</a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation" data-req="NFR-13">
+      <a href="index.html" class="" >Home</a>      <a href="shop.html" class="active" >Shop</a> <a href="wishlist.html" class="" >Wishlist</a>      <button class="icon-btn side-menu-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-auth-mobile" data-auth-links></div>
+    </nav>
+
+    <form class="header-search" action="shop.html" method="get" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" name="q" placeholder="Search products" aria-label="Search products">
+    </form>
+
+    <div class="nav-actions">
+      <div class="auth-links" data-auth-links></div>
+      <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount" hidden>0</span>
+      </a>
+      <button class="icon-btn side-menu-btn mobile-side-btn" type="button" aria-label="Open side menu" title="More pages">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<div class="container page-head">
+  <div class="crumbs"><a href="index.html">Home</a> / Shop</div>
+  <h1 id="shopTitle">Shop all</h1>
+  <p class="muted" id="resultCount" aria-live="polite" data-req="NFR-02"></p>
+</div>
+
+<div class="container shop-layout">
+  <aside class="filters" id="filters" aria-label="Filters" data-req="UFR-06">
+    <div class="row between" style="margin-bottom:14px"><b>Filters</b><button class="link-btn small" id="resetFilters" type="button">Reset all</button></div>
+
+    <div class="field" data-req="UFR-05">
+      <label for="fq">Search</label>
+      <input type="search" id="fq" placeholder="Name or keyword, e.g. linen" autocomplete="off">
+    </div>
+
+    <h3>Category</h3><div id="fCats"></div>
+    <h3>Size</h3><div class="chips" id="fSizes"></div>
+    <h3>Colour</h3><div class="swatches" id="fColors"></div>
+    <h3>Price (EGP)</h3>
+    <div class="price-row"><input type="number" id="pMin" min="0" placeholder="Min" aria-label="Minimum price"><span>–</span><input type="number" id="pMax" min="0" placeholder="Max" aria-label="Maximum price"></div>
+    <h3>Availability</h3>
+    <label class="chk"><input type="checkbox" id="fStock"> In stock only</label>
+    <label class="chk"><input type="checkbox" id="fSale"> On sale</label>
+    <button class="btn dark block filter-toggle" id="closeFilters" type="button" style="margin-top:18px">Show results</button>
+  </aside>
+
+  <section>
+    <div class="toolbar">
+      <button class="btn ghost small filter-toggle" id="openFilters" type="button">☰ Filters</button>
+      <div class="row gap" style="margin-left:auto" data-req="UFR-07">
+        <label for="sort" class="small muted" style="margin:0">Sort by</label>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="new">Newest arrivals</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </div>
+    <div class="pgrid" id="grid" data-req="UFR-04"></div>
+  </section>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark">T</span>THREAD</a>
+      <p class="muted">Everyday clothing, sized right and styled together.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="shop.html">All products</a>
+      <a href="shop.html?cat=Tops">Tops</a>
+      <a href="shop.html?cat=Bottoms">Bottoms</a>
+      <a href="shop.html?cat=Outerwear">Outerwear</a>
+    </div>
+    <div>
+      <h4>Account</h4>
+      <a href="account.html">My account</a>
+      <a href="orders.html">My orders</a>
+      <a href="track-order.html">Track your order</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+    <div>
+      <h4>Information</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="regulations.html">Shopping Regulations</a>
+      <a href="admin/index.html">Admin dashboard</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 THREAD · Clothing Management System</span>
+    <span class="muted">Demo data is stored in your browser only.</span>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/seed.js?v=2.3"></script>
+<script src="assets/js/core.js?v=2.3"></script>
+<script src="assets/js/shop.js?v=2.3"></script>
+</body>
+</html>
